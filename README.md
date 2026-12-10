@@ -7,7 +7,7 @@
 
 <br>
 
-![Visits](https://komarev.com/ghpvc/?username=sunspedro&style=flat-square&color=ffffff&label=VISITS)&nbsp;&nbsp;&nbsp;![Followers](https://img.shields.io/github/followers/sunspedro?style=flat-square&color=ffffff&labelColor=ffffff&label=FOLLOWERS)&nbsp;&nbsp;&nbsp;![PULL REQUESTS](https://img.shields.io/badge/PULL%20REQUESTS-5-ffffff?style=flat-square&labelColor=ffffff)&nbsp;&nbsp;&nbsp;![CONTRIBUTIONS](https://img.shields.io/badge/CONTRIBUTIONS-557-ffffff?style=flat-square&labelColor=ffffff)&nbsp;&nbsp;&nbsp;![REPOS](https://img.shields.io/badge/REPOS-61-ffffff?style=flat-square&labelColor=ffffff)&nbsp;&nbsp;&nbsp;![ON GITHUB SINCE](https://img.shields.io/badge/ON%20GITHUB%20SINCE-2025-ffffff?style=flat-square&labelColor=ffffff)
+![Visits](https://komarev.com/ghpvc/?username=sunspedro&style=flat-square&color=000000&label=VISITS)&nbsp;&nbsp;&nbsp;![Followers](https://img.shields.io/github/followers/sunspedro?style=flat-square&color=ffffff&labelColor=ffffff&label=FOLLOWERS)&nbsp;&nbsp;&nbsp;![PULL REQUESTS](https://img.shields.io/badge/PULL%20REQUESTS-5-ffffff?style=flat-square&labelColor=ffffff)&nbsp;&nbsp;&nbsp;![CONTRIBUTIONS](https://img.shields.io/badge/CONTRIBUTIONS-557-ffffff?style=flat-square&labelColor=ffffff)&nbsp;&nbsp;&nbsp;![REPOS](https://img.shields.io/badge/REPOS-61-ffffff?style=flat-square&labelColor=ffffff)&nbsp;&nbsp;&nbsp;![ON GITHUB SINCE](https://img.shields.io/badge/ON%20GITHUB%20SINCE-2025-ffffff?style=flat-square&labelColor=ffffff)
 
 </div>
 
