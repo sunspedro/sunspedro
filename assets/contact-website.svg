@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="70" viewBox="0 0 225 70" role="img" aria-label="WEBSITE">
+<rect width="225" height="70" fill="#000"/>
+<rect x="0" y="0" width="225" height="2" fill="#fff"/><rect x="0" y="68" width="225" height="2" fill="#fff"/>
+<rect x="223" y="0" width="2" height="70" fill="#fff"/>
+<rect x="27.5" y="15.0" width="170" height="40" rx="4" fill="#fff"/>
+<g transform="translate(45.5 26.0)"><g fill="none" stroke="#000" stroke-width="1.6"><circle cx="9" cy="9" r="8"/><ellipse cx="9" cy="9" rx="3.6" ry="8"/><path d="M1 9H17M2.2 5H15.8M2.2 13H15.8"/></g></g>
+<text x="73.5" y="40.0" font-family="'JetBrains Mono','Courier New',monospace" font-weight="700" font-size="14" fill="#000" letter-spacing="1">WEBSITE</text></svg>

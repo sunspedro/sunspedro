@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Pedro Suns - web developer">
+<defs>
+<pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity="0.10"/></pattern>
+<pattern id="gr" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-width="0.5" opacity="0.12"/></pattern>
+<clipPath id="band"><rect x="0" y="0" width="900" height="26"><animate attributeName="y" dur="3.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.2;0.4;0.6;0.8" values="30;110;60;140;90"/></rect></clipPath>
+
+</defs>
+<rect width="900" height="190" fill="#000000"/>
+<rect width="900" height="190" fill="url(#gr)"/>
+<path d="M18 40V18H40" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M882 40V18H860" fill="none" stroke="#ffffff" stroke-width="3"/>
+<text text-anchor="middle" x="450.0" y="127" font-family="Impact,'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="104" letter-spacing="8" fill="none" stroke="#ffffff" stroke-width="1.5"><animateTransform attributeName="transform" type="translate" dur="3.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.55;0.58;0.62;0.66;1" values="0 0;0 0;-10 2;8 -2;-4 0;0 0"/>PEDRO SUNS</text>
+<text text-anchor="middle" x="450.0" y="127" font-family="Impact,'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="104" letter-spacing="8" fill="#ffffff">PEDRO SUNS</text>
+<g clip-path="url(#band)" opacity="0"><animate attributeName="opacity" dur="3.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.55;0.68" values="0;1;0"/><text text-anchor="middle" x="450.0" y="127" font-family="Impact,'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="104" letter-spacing="8" fill="#ffffff" stroke="#000000" stroke-width="2" transform="translate(12 0)">PEDRO SUNS</text></g>
+<rect width="900" height="190" fill="url(#sl)"/>
+<rect x="1" y="1" width="898" height="188" fill="none" stroke="#ffffff" stroke-width="2"/>
+</svg>
